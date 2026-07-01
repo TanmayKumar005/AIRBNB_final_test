@@ -1,0 +1,23 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AirbnbUITestSuite" parallel="false" verbose="1">
+
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="AirbnbUITests">
+        <classes>
+            <class name="tests.TC01_HomePageLoadTest"/>
+            <class name="tests.TC02_LoginButtonVisibilityTest"/>
+            <class name="tests.TC03_LoginModalOpenTest"/>
+            <class name="tests.TC04_DestinationAutoSuggestTest"/>
+            <class name="tests.TC05_ValidDestinationSearchTest"/>
+            <class name="tests.TC06_GuestCounterIncrementTest"/>
+            <class name="tests.TC07_CategoryFiltersDisplayTest"/>
+            <class name="tests.TC08_ListingDetailNavigationTest"/>
+            <class name="tests.TC09_FooterLinksPresenceTest"/>
+            <class name="tests.TC10_InvalidDestinationSearchTest"/>
+        </classes>
+    </test>
+
+</suite>
